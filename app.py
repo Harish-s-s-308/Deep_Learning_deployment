@@ -26,7 +26,7 @@ if upload_file is not None:
 
 #conver image to array
 
-image_array = 255-image_array
+image_array = 255 - image_array
 
 # normalize image
 
